@@ -1,0 +1,1 @@
+Goto [My Sparetime Blog](http://blog.copyabsh.com)
