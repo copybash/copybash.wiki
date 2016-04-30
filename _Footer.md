@@ -1,1 +1,1 @@
-Goto [My Sparetime Blog](http://blog.copyabsh.com)
+Goto [My Sparetime Blog](http://blog.copybash.com)
